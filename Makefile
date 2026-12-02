@@ -5,7 +5,7 @@ setup: install build-css
 install:
 	uv sync
 
-build: install build-css
+build: install
 
 build-css:
 	npm run build:css
@@ -25,3 +25,4 @@ render-start: init-db
 
 lint:
 	uv run ruff check .
+	
