@@ -1,0 +1,29 @@
+{
+  "name": "python-project-207",
+  "version": "1.0.0",
+  "description": "[![Actions Status](https://github.com/Jacjaram/python-project-207/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/Jacjaram/python-project-207/actions)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build:css": "tailwindcss --input assets/css/source.css --output src/page_analyzer/static/css/main.css --minify"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jacjaram/python-project-207.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Jacjaram/python-project-207/issues"
+  },
+  "homepage": "https://github.com/Jacjaram/python-project-207#readme",
+  "allowScripts": {
+    "@parcel/watcher": false
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "@tailwindcss/forms": "^0.5.11",
+    "tailwindcss": "^4.3.5"
+  }
+}
