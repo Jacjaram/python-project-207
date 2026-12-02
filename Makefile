@@ -1,6 +1,6 @@
 PORT ?= 8000
 
-setup: install build-css
+setup: install
 
 install:
 	uv sync
@@ -25,4 +25,3 @@ render-start: init-db
 
 lint:
 	uv run ruff check .
-	
